@@ -1,0 +1,227 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".inspectandeditprofile">
+
+    <Button
+        android:id="@+id/confirmEditsBTN"
+        android:layout_width="131dp"
+        android:layout_height="63dp"
+        android:text="Confirm Edits"
+        android:textSize="16sp"
+        app:layout_constraintBottom_toBottomOf="@+id/editModeBTN"
+        app:layout_constraintEnd_toEndOf="@+id/inspectToMainBTN"
+        app:layout_constraintStart_toStartOf="@+id/inspectToMainBTN"
+        app:layout_constraintTop_toTopOf="@+id/editModeBTN" />
+
+    <TextView
+        android:id="@+id/textView20"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="24dp"
+        android:text="Major:"
+        android:textSize="20sp"
+        app:layout_constraintBottom_toBottomOf="@+id/InspectMajorTV"
+        app:layout_constraintEnd_toStartOf="@+id/InspectMajorTV"
+        app:layout_constraintTop_toTopOf="@+id/InspectMajorTV" />
+
+    <TextView
+        android:id="@+id/textView18"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="24dp"
+        android:text="Gpa:"
+        android:textSize="20sp"
+        app:layout_constraintBottom_toBottomOf="@+id/InspectGpaET"
+        app:layout_constraintEnd_toStartOf="@+id/InspectGpaET"
+        app:layout_constraintTop_toTopOf="@+id/InspectGpaET" />
+
+    <TextView
+        android:id="@+id/textView17"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="24dp"
+        android:text="Age:"
+        android:textSize="20sp"
+        app:layout_constraintBottom_toBottomOf="@+id/InspectAgeET"
+        app:layout_constraintEnd_toStartOf="@+id/InspectAgeET"
+        app:layout_constraintTop_toTopOf="@+id/InspectAgeET" />
+
+    <TextView
+        android:id="@+id/InspectUnameTV"
+        android:layout_width="236dp"
+        android:layout_height="27dp"
+        android:layout_marginTop="16dp"
+        android:layout_marginEnd="16dp"
+        android:text="TextView"
+        android:textAlignment="viewStart"
+        android:textSize="20sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/InspectMajorTV"
+        android:layout_width="236dp"
+        android:layout_height="27dp"
+        android:layout_marginTop="16dp"
+        android:text="TextView"
+        android:textAlignment="viewStart"
+        android:textSize="20sp"
+        app:layout_constraintEnd_toEndOf="@+id/InspectGpaET"
+        app:layout_constraintStart_toStartOf="@+id/InspectGpaET"
+        app:layout_constraintTop_toBottomOf="@+id/InspectGpaET" />
+
+    <Button
+        android:id="@+id/inspectToMainBTN"
+        android:layout_width="283dp"
+        android:layout_height="73dp"
+        android:layout_marginBottom="16dp"
+        android:text="Return"
+        android:textSize="34sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <EditText
+        android:id="@+id/InspectFnameET"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:ems="10"
+        android:inputType="text"
+        android:text="Name"
+        android:textSize="20sp"
+        app:layout_constraintEnd_toEndOf="@+id/InspectUnameTV"
+        app:layout_constraintStart_toStartOf="@+id/InspectUnameTV"
+        app:layout_constraintTop_toBottomOf="@+id/InspectUnameTV" />
+
+    <EditText
+        android:id="@+id/InspectLnameET"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:ems="10"
+        android:inputType="text"
+        android:text="Name"
+        android:textSize="20sp"
+        app:layout_constraintEnd_toEndOf="@+id/InspectFnameET"
+        app:layout_constraintStart_toStartOf="@+id/InspectFnameET"
+        app:layout_constraintTop_toBottomOf="@+id/InspectFnameET" />
+
+    <EditText
+        android:id="@+id/InspectEmailET"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:ems="10"
+        android:inputType="text"
+        android:text="Name"
+        android:textSize="20sp"
+        app:layout_constraintEnd_toEndOf="@+id/InspectLnameET"
+        app:layout_constraintStart_toStartOf="@+id/InspectLnameET"
+        app:layout_constraintTop_toBottomOf="@+id/InspectLnameET" />
+
+    <EditText
+        android:id="@+id/InspectAgeET"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:ems="10"
+        android:inputType="text"
+        android:text="Name"
+        android:textSize="20sp"
+        app:layout_constraintEnd_toEndOf="@+id/InspectEmailET"
+        app:layout_constraintStart_toStartOf="@+id/InspectEmailET"
+        app:layout_constraintTop_toBottomOf="@+id/InspectEmailET" />
+
+    <EditText
+        android:id="@+id/InspectGpaET"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:ems="10"
+        android:inputType="text"
+        android:text="Name"
+        android:textSize="20sp"
+        app:layout_constraintEnd_toEndOf="@+id/InspectAgeET"
+        app:layout_constraintStart_toStartOf="@+id/InspectAgeET"
+        app:layout_constraintTop_toBottomOf="@+id/InspectAgeET" />
+
+    <Button
+        android:id="@+id/editModeBTN"
+        android:layout_width="99dp"
+        android:layout_height="80dp"
+        android:layout_marginStart="24dp"
+        android:layout_marginBottom="24dp"
+        android:text="Edit Mode"
+        android:textSize="16sp"
+        app:layout_constraintBottom_toTopOf="@+id/inspectToMainBTN"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <Spinner
+        android:id="@+id/editMajorSpinner"
+        android:layout_width="191dp"
+        android:layout_height="67dp"
+        android:layout_marginTop="16dp"
+        app:layout_constraintEnd_toEndOf="@+id/InspectMajorTV"
+        app:layout_constraintStart_toStartOf="@+id/InspectMajorTV"
+        app:layout_constraintTop_toBottomOf="@+id/InspectMajorTV" />
+
+    <TextView
+        android:id="@+id/textView12"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="24dp"
+        android:text="Username:"
+        android:textSize="20sp"
+        app:layout_constraintBottom_toBottomOf="@+id/InspectUnameTV"
+        app:layout_constraintEnd_toStartOf="@+id/InspectUnameTV"
+        app:layout_constraintTop_toTopOf="@+id/InspectUnameTV" />
+
+    <TextView
+        android:id="@+id/textView14"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="24dp"
+        android:text="First name:"
+        android:textSize="20sp"
+        app:layout_constraintBottom_toBottomOf="@+id/InspectFnameET"
+        app:layout_constraintEnd_toStartOf="@+id/InspectFnameET"
+        app:layout_constraintTop_toTopOf="@+id/InspectFnameET" />
+
+    <TextView
+        android:id="@+id/textView15"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="24dp"
+        android:text="Last name:"
+        android:textSize="20sp"
+        app:layout_constraintBottom_toBottomOf="@+id/InspectLnameET"
+        app:layout_constraintEnd_toStartOf="@+id/InspectLnameET"
+        app:layout_constraintTop_toTopOf="@+id/InspectLnameET" />
+
+    <TextView
+        android:id="@+id/textView16"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="24dp"
+        android:text="Email:"
+        android:textSize="20sp"
+        app:layout_constraintBottom_toBottomOf="@+id/InspectEmailET"
+        app:layout_constraintEnd_toStartOf="@+id/InspectEmailET"
+        app:layout_constraintTop_toTopOf="@+id/InspectEmailET" />
+
+    <TextView
+        android:id="@+id/inspectErrorTextTV"
+        android:layout_width="200dp"
+        android:layout_height="50dp"
+        android:layout_marginBottom="4dp"
+        app:layout_constraintBottom_toTopOf="@+id/confirmEditsBTN"
+        app:layout_constraintEnd_toEndOf="@+id/confirmEditsBTN"
+        app:layout_constraintStart_toStartOf="@+id/confirmEditsBTN" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
